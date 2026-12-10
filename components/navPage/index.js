@@ -28,18 +28,24 @@ import PlantDivider from "../plantDivider";
  */
 export default function NavPage({ page, html }) {
   const { title, intro, schedule, storeLink, contactDetails, note } = page;
+  // The first vine separates the opening (intro, schedule) from what follows.
+  // With nothing on one side of it, it only stacks against the title or the
+  // closing leafy vine — as it did on Contact, which has neither intro nor
+  // schedule — so it renders only when it divides two things.
+  const hasOpening = Boolean(intro) || schedule.length > 0;
+  const hasFollowing = Boolean(html || note || storeLink || contactDetails);
   return (
 		<article className={styles.navPage}>
 			<NavTitle title={title} />
 			<NavIntro intro={intro} />
 			<NavSchedule schedule={schedule} />
-			<PlantDivider />
+			{hasOpening && hasFollowing ? <PlantDivider className={styles.divider} /> : ""}
 			<NavContent html={html} />
 			<NavNote note={note} />
-			{html && storeLink ? <PlantDivider /> : ""}
+			{html && storeLink ? <PlantDivider className={styles.divider} /> : ""}
 			<NavStoreLink show={storeLink} />
 			<NavContactDetails show={contactDetails} />
-			<PlantDivider leaves />
+			<PlantDivider leaves className={styles.divider} />
 		</article>
 	);
 }

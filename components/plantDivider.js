@@ -28,12 +28,14 @@ const SHUFFLED_PLANT_ICONS = [
  * rotates which slice of the shuffled icon set is shown, so multiple
  * dividers on one page don't all repeat the same icons.
  *
- * @param {{count?: number, offset?: number, leaves?: boolean}} props
+ * @param {{count?: number, offset?: number, leaves?: boolean, className?: string}} props
+ *   `className` lets a layout adjust the divider's width and alignment.
  */
 export default function PlantDivider({
 	count = 10,
 	offset = 0,
 	leaves = false,
+	className = "",
 }) {
 	const icons = Array.from(
 		{ length: count },
@@ -60,7 +62,7 @@ export default function PlantDivider({
 	}
 
 	return (
-		<div className={styles.plantDivider}>
+		<div className={`${styles.plantDivider} ${className}`.trim()}>
 			<span className="vine-divider" aria-hidden="true" />
 			{showLeaves(leaves)}
 		</div>

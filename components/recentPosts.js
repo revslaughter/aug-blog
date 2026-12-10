@@ -1,8 +1,9 @@
 import Link from "next/link";
+import styles from "./recentPosts.module.css";
 
 export default function RecentPosts({ posts }) {
   return (
-    <div>
+    <div className={styles.recentPosts}>
       <h1>Recent posts</h1>
       {posts.length === 0 ? (
         <p>No posts yet — check back soon!</p>
@@ -15,9 +16,9 @@ export default function RecentPosts({ posts }) {
 
 function PostPreview({ title, author, slug }) {
   return (
-    <div style={{ fontSize: "x-large" }}>
+    <p className={styles.post}>
       <Link href={`/posts/${slug}`}>{title}</Link>
-      {` (by ${author})`}
-    </div>
+      {author && <span className={styles.author}>{` (by ${author})`}</span>}
+    </p>
   );
 }

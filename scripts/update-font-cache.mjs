@@ -1,7 +1,9 @@
 /**
  * Rebuild the offline Google Fonts cache used by the screenshot tests.
  *
- * `styles/globals.css` pulls Marcellus and VT323 from the Google Fonts CDN.
+ * `styles/globals.css` pulls VT323 from the Google Fonts CDN. (It also pulled
+ * Marcellus until that unused import was removed; its cached files stay until
+ * the next deliberate re-run of this script.)
  * Vollkorn, the body face, is loaded separately via next/font/google in
  * pages/_app.js, which self-hosts it as a static asset at build time — it
  * never touches this cache and needs no entry here.

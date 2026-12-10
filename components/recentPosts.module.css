@@ -1,0 +1,15 @@
+/* The blog index uses the section pages' reading column: 600px, left-aligned
+   in the page card, so its heading starts where every other page's does. */
+.recentPosts {
+  max-width: 600px;
+}
+
+.post {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0 0 0.75rem;
+}
+
+.author {
+  color: var(--color-accent-green-soft);
+}

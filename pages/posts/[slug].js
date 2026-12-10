@@ -21,7 +21,7 @@ export default function Post(props) {
         type="article"
       />
       <article>
-        <header>
+        <header className="article-header">
           <h1 className="article-title">{props.title}</h1>
           <div className="byline">
             {props.author && (

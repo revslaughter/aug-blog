@@ -2,7 +2,6 @@
    next/font/google in pages/_app.js instead, which self-hosts it at build
    time and exposes it as the --font-body custom property picked up by
    .font-root below. See the comment in _app.js for why. */
-@import url("https://fonts.googleapis.com/css2?family=Marcellus&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
 
 /*
@@ -60,6 +59,18 @@ a:focus {
   box-sizing: border-box;
 }
 
+/* One keyboard focus ring for every link and control, in grape so it reads on
+   the cream ground, the seed-paper card and the leaf-green nav bar alike. */
+:focus-visible {
+  outline: 2px solid var(--color-accent-grape);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--color-border);
+  color: var(--color-text);
+}
+
 code {
   font-family: "VT323", monospace;
 }
@@ -81,16 +92,25 @@ article > header {
   max-width: max-content;
 }
 
+/* Post and recipe headers share the body's 38rem column and left edge, so the
+   title, byline and first paragraph line up instead of the title centring on
+   its own width. (The bare `article > header` rule above still serves pages
+   that have no .article-header.) */
+article > header.article-header {
+  max-width: 38rem;
+  margin: 0 auto;
+}
+
 .article-title {
   color: var(--color-accent-green);
-  font-size: 48px;
+  font-size: clamp(2.25rem, 8vw, 48px);
   margin-bottom: 0px;
-  padding: 8px;
+  text-wrap: balance;
 }
 
 .byline {
   font-size: medium;
-  padding: 12px;
+  padding: 0.75rem 0 0;
 }
 
 .article-content {
@@ -114,7 +134,12 @@ article > header {
   width: 100%;
   height: 20px;
   margin: 0.5rem auto;
-  background: url("/vine-divider.svg");
+  /* A fixed tile, repeated sideways. The SVG has a viewBox (20:1) but no
+     intrinsic size and uses preserveAspectRatio="none", so without a size it
+     stretched to fill whatever width it got: the waves bunched up in a narrow
+     card (Contact) and spread out in a wide one. 400 × 20 keeps the SVG's own
+     proportions, and the path starts and ends at mid-height so tiles join. */
+  background: url("/vine-divider.svg") center / 400px 20px repeat-x;
 }
 
 /* Nav scaffolding for the section overhaul (see components/layout.js).

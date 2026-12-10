@@ -10,9 +10,7 @@ export default function BlogHome(props) {
         description="News, events, and education from Antioch Urban Growers — growing food and community in Kansas City."
         path="/posts"
       />
-      <div style={{ padding: "4rem" }}>
-        <RecentPosts posts={props.posts} />
-      </div>
+      <RecentPosts posts={props.posts} />
     </Layout>
   );
 }
