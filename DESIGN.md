@@ -60,7 +60,6 @@ rounded:
   card: "1.75rem"
   dialog: "0.9rem"
   panel: "0.75rem"
-  inset: "0.4rem"
   round: "50%"
 spacing:
   xs: "0.5rem"
@@ -101,14 +100,11 @@ components:
     padding: "1.75rem 1.5rem 1.5rem"
     width: "32rem"
   schedule-panel:
-    backgroundColor: "{colors.trellis-line}"
-    rounded: "{rounded.panel}"
-    padding: "0.5rem"
-    width: "24rem"
-  schedule-row:
     backgroundColor: "{colors.sprout-wash}"
-    rounded: "{rounded.inset}"
-    padding: "8px"
+    textColor: "{colors.bark}"
+    rounded: "{rounded.panel}"
+    padding: "0.25rem 1.25rem"
+    width: "24rem"
 ---
 
 # Design System: Antioch Urban Growers
@@ -147,14 +143,14 @@ A warm, low-contrast ground with three earthy accents, each with one job.
 
 ### Tertiary
 
-- **Grape** (#6d3c82, `--color-accent-grape`): link hover and focus, the borders of event cards and the event dialog, the left edge of schedule rows, the grape-cluster icon. Used in small amounts only.
+- **Grape** (#6d3c82, `--color-accent-grape`): link hover, the keyboard focus ring, the pressed edge on event cards, the event dialog and the schedule panel, the grape-cluster icon. Used in small amounts only.
 
 ### Neutral
 
 - **Greenhouse Cream** (#f3ecd9, `--color-bg`): the page ground. Also the `theme-color` meta tag in `pages/_app.js`; keep both in step.
 - **Seed Paper** (#faf6ea, `--color-surface`): the page card and the sticky event-feed heading.
-- **Sprout Wash** (#eef1de, `--color-surface-alt`): fills inside the card — event cards, the event dialog, schedule rows.
-- **Trellis Line** (#cdd8ab, `--color-border`): the page card border, the column divider in the home split, the schedule panel fill.
+- **Sprout Wash** (#eef1de, `--color-surface-alt`): fills inside the card — event cards, the event dialog, the schedule panel.
+- **Trellis Line** (#cdd8ab, `--color-border`): the page card border, the column divider in the home split, the rules between schedule rows, text selection.
 - **Leaf Band** (#c1cf9c, `--color-nav-bg`): the nav bar.
 - **Bark** (#46352a, `--color-text`, `--color-nav-text`): all body text and nav text.
 
@@ -174,11 +170,11 @@ Headings and body share one family. Hierarchy comes from size, weight (700 for a
 
 ### Hierarchy
 
-- **Display** (700, 48px, 1.15, 0.01em): post and recipe titles (`.article-title`).
+- **Display** (700, 48px, 1.15, 0.01em): post and recipe titles (`.article-title`). Scales down on phones (`clamp(2.25rem, 8vw, 48px)`) and wraps balanced.
 - **Headline** (700, 2em, 1.15, 0.01em): section page titles (`h1`).
 - **Title** (700, 1.5em, 1.15, 0.01em): Markdown `h2` inside a page body.
 - **Card Title** (700, 1.3rem, 1.15): event card and event dialog titles.
-- **Body** (400, 1rem, 1.5): page prose. Reading measure is 38rem for posts and recipes, 600px for section pages.
+- **Body** (400, 1rem, 1.5): page prose. Reading measure is 38rem for posts and recipes (title and byline share it), 600px for section pages and the blog index.
 - **Tagline** (400 italic, 1.15rem): the home tagline, in vine green soft. Notes and the empty-feed message use the same italic voice at body size.
 - **Call to Action** (400, 1.5rem): the "Visit our Store" link, the one large link on a page.
 - **Label** (700, 0.9rem): the event date line, in date amber.
@@ -191,37 +187,35 @@ Headings and body share one family. Hierarchy comes from size, weight (700 for a
 
 - **Ground and card.** A full-width leaf-band nav bar sits at the top. Below it, one page card (max 72rem) is centred on the cream ground, with fluid outer margin `clamp(1.5rem, 4vw, 3.5rem)` and fluid inner padding `clamp(2rem, 6vw, 4.5rem) clamp(1.5rem, 6vw, 4rem)`.
 - **Home split.** Below 800px the home page is one centred column with a 3rem gap between the info column and the event feed. At 800px and above it becomes two columns: a sticky 380px info column on the left, separated by a 1px trellis-line border, and the event feed filling the rest, with a 2.5rem gap.
-- **Section pages.** One left-aligned reading column, max 600px. Title, intro, schedule, body, store link and note all share one left edge.
+- **Section pages and the blog index.** One left-aligned reading column, max 600px. Title, intro, schedule, body, store link and note all share one left edge.
+- **Posts and recipes.** One centred 38rem column; the header (title and byline) and the body share its left edge.
 - **Rhythm.** The home column stacks its blocks with a 1.75rem gap. Event cards stack with a 1.25rem gap. Small padding steps are 0.5rem and 0.75rem.
 - **Breakpoint.** One breakpoint only: 800px.
 - **Nav bar.** Links wrap and centre; the bar is static, not fixed, so it can hold any number of sections the client turns on.
 
 ## Elevation & Depth
 
-**Status: provisional.** Depth was designed by eye, case by case, and there is no agreed rule yet. The goal is consistency. The rule below is a proposal drawn from what the site already does best; confirm it before work enforces it.
+Depth used to be designed by eye, case by case. The Pressed Edge Rule is now agreed and applied; the One Pane Rule is still a proposal.
 
-### Shadow Vocabulary (as built)
+### Shadow Vocabulary
 
 - **Card ambient** (`0 1.5rem 3rem rgba(70, 53, 42, 0.1)`): the page card. The one true lift on the site.
 - **Feed heading fade** (`-5px 10px 5px 5px var(--color-surface)`): the sticky "Upcoming Events" heading. A seed-paper fade that hides cards scrolling under it. Functional, not depth.
-- **Schedule panel offset** (`2px 2px 4px -1px var(--color-accent-green-soft)`): the schedule panel. Drift.
-- **Schedule row glow** (`0px 0px 6px -3px var(--color-accent-gold)`): each schedule row. Drift.
-- **Event card hover** (`0.25 0.5rem 1.25rem rgba(70, 53, 42, 0.6)`): invalid CSS (unitless first length), so the browser drops it and only the 1px lift renders. Drift.
 - **Dialog backdrop** (`hsla(33, 33%, 15%, 0.55)` with 1px blur): the event dialog backdrop.
 
 ### Named Rules
 
 **The One Pane Rule (proposed).** The page card is the only element that casts an ambient shadow. Everything inside the card is flat and gets its depth from tone (sprout wash on seed paper) and from its border.
 
-**The Pressed Edge Rule (proposed).** An inner block that needs to stand out uses the event card's pressed edge: a 1px grape border, thickened to 3px on the right and 2px on the bottom. It does not use a shadow.
+**The Pressed Edge Rule.** An inner block that needs to stand out uses the event card's pressed edge: a 1px grape border, thickened to 3px on the right and 2px on the bottom. It does not use a shadow, and it never uses a bar on one side only.
 
 ## Shapes
 
-- **Soft, pebble-like corners.** The page card, event cards and the event dialog card use large radii (1.75rem; the event card and dialog card use 1.8rem, which is drift toward 1.75rem). The native `<dialog>` element itself uses 0.9rem.
-- **Smaller panels** use 0.75rem (schedule panel), and rows inside them use 0.4rem.
+- **Soft, pebble-like corners.** The page card, event cards and the event dialog card use one large radius (1.75rem). The native `<dialog>` element itself uses 0.9rem.
+- **Smaller panels** use 0.75rem (schedule panel).
 - **Round** (50%): the dialog close button hover.
-- **Borders** are thin and coloured, never grey: trellis line for the page card and split divider, grape for event surfaces and schedule rows.
-- **Organic dividers.** The vine divider (`/vine-divider.svg`, 20px high) and the plant divider (vine plus scattered 20px plant icons from `public/plants/`, alternately raised and flipped) replace `<hr>`.
+- **Borders** are thin and coloured, never grey: trellis line for the page card, split divider and schedule row rules; the grape pressed edge for event surfaces and the schedule panel.
+- **Organic dividers.** The vine divider (`/vine-divider.svg`, a fixed 400 × 20px tile repeated sideways, so the waves keep one density at every width) and the plant divider (vine plus scattered 20px plant icons from `public/plants/`, alternately raised and flipped) replace `<hr>`.
 
 ## Components
 
@@ -235,7 +229,11 @@ A quiet band of leaf green across the top. Bark text, no underline at rest, 0.5r
 
 ### Text Link
 
-Date amber, underlined with a 0.15em offset, colour transition 0.15s ease. Hover and focus turn it grape. There is no custom focus ring; the browser default shows.
+Date amber, underlined with a 0.15em offset, colour transition 0.15s ease. Hover and focus turn it grape.
+
+### Focus Ring
+
+Every link and control shows one keyboard focus ring: a 2px grape outline at a 3px offset (`:focus-visible` in `styles/globals.css`). Text selection is trellis line behind bark text.
 
 ### Store Link (Call to Action)
 
@@ -243,19 +241,19 @@ The single large action on a page: a text link at 1.5rem, centred, framed by pla
 
 ### Event Card (Signature)
 
-The farm's upcoming events, in the right column on the home page. Sprout wash fill, grape pressed edge (1px, 3px right, 2px bottom), 1.8rem radius, 1.25rem × 1.5rem padding. Inside: a bold amber date label, a vine-green card title, a soft-green location, and a 0.9rem description with line breaks kept. The whole card is a stretched button that opens the event dialog; inline links sit above it on `z-index: 1`. Hover lifts it by 1px.
+The farm's upcoming events, in the right column on the home page. Sprout wash fill, grape pressed edge (1px, 3px right, 2px bottom), 1.8rem radius, 1.25rem × 1.5rem padding. Inside: a bold amber date label, a vine-green card title, a soft-green location, and a 0.9rem description with line breaks kept. The whole card is a stretched button that opens the event dialog; inline links sit above it on `z-index: 1`. Hover lifts it by 1px (no lift when the visitor asks for reduced motion).
 
 ### Event Dialog
 
-A native `<dialog>`. The inner card has a sprout wash fill, a grape border (2px sides, 0.5px top, 4px bottom), 1.8rem radius, max 32rem. It enters with a 0.15s fade and 0.5rem rise. The close button is a 2rem round target with a seed-paper hover. The backdrop is a dark bark wash with a 1px blur.
+A native `<dialog>`. The inner card has a sprout wash fill, a grape border (2px sides, 0.5px top, 4px bottom), 1.8rem radius, max 32rem. It enters with a 0.15s fade and 0.5rem rise (none with reduced motion). The close button is a 2rem round target with a seed-paper hover. The backdrop is a dark bark wash with a 1px blur.
 
 ### Schedule Panel
 
-The "when" block on a section page, from the `schedule` frontmatter. A trellis-line panel (0.75rem radius, max 24rem) holding sprout-wash rows (0.4rem radius) with a 2px grape left edge. Each row has an underlined label (`dt`) and a value (`dd`).
+The "when" block on a section page, from the `schedule` frontmatter. One flat sprout-wash panel with the grape pressed edge (0.75rem radius, max 24rem), at the column's left edge. Rows are separated by a 1px trellis-line rule; there is no box per row. Each row has a bold vine-green label (`dt`, never underlined, because underline means link) and a value (`dd`).
 
 ### Plant Divider (Signature)
 
-The vine divider, max 32rem, optionally with ten plant icons scattered along it. The icon order is fixed (pre-shuffled) so the static export and the browser render match. The leafy version closes the home column and section pages.
+The vine divider, optionally with ten plant icons scattered along it. On the home page it is centred at max 32rem; on section pages it spans the 600px column from its left edge. A section page shows the plain vine only when it separates an opening (intro or schedule) from content below it, so two vines never stack. The icon order is fixed (pre-shuffled) so the static export and the browser render match. The leafy version closes the home column and section pages.
 
 ## Do's and Don'ts
 
@@ -274,8 +272,7 @@ The vine divider, max 32rem, optionally with ten plant icons scattered along it.
 - **Don't** add a second display typeface. Vollkorn carries all reading text.
 - **Don't** use stock photos of tractors, glossy blue-green gradients or "solutions" language (corporate agri-business).
 - **Don't** use stark black and white, thin sans-serif type or a restaurant-menu minimalism (trendy farm-to-table).
-- **Don't** add a new shadow inside the page card until the depth rule is agreed; the schedule panel and row shadows are drift, not precedent.
+- **Don't** put a shadow or a one-sided bar on a block inside the page card; use the pressed edge.
+- **Don't** underline anything that is not a link.
 - **Don't** add filled buttons; actions are large text links.
 - **Don't** hard-code hex values in component stylesheets.
-- **Don't** treat the leftover `create-next-app` styles in `styles/Home.module.css` (`.title`, `.card`, `.grid`, `.footer`, `.code`, `#0070f3`, `#eaeaea`) as part of the system. They are unused.
-- **Don't** rely on the Marcellus `@import` in `styles/globals.css`. No rule uses it.

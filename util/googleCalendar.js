@@ -695,31 +695,23 @@ function formatDisplayDate({ start, allDay, startDate }) {
  * The clock time and its zone are bound together with non-breaking spaces, so
  * the only place this line can wrap is the comma after the year.
  *
- * The narrowest place it has to fit is the card at the 375px viewport, where
- * the date line gets 218px. In Suranna, the face the site actually loads, the
- * longest line this can produce — "Sep 30, 2026, 12:00 PM CDT" — measures
- * 197px, so the label costs a line break nowhere: every card stays one line at
- * every viewport, which is why adding it moves so few pixels.
+ * The narrowest place it has to fit is the event card at a phone viewport. The
+ * longest line this can produce — "Sep 30, 2026, 12:00 PM CDT" — sits close to
+ * that width, and the exact width depends on the face that renders it: the
+ * self-hosted Vollkorn (bold, in `.date`), the Georgia/Times fallback before
+ * it loads, or whatever the pinned Playwright container substitutes.
  *
- * The binding is for the fallback font. globals.css loads Suranna with
- * `display=swap`, so the first paint of every visit renders in the fallback
- * serif, as does the whole visit for anyone whose browser cannot reach
- * fonts.googleapis.com. That face is wider: the same line measures 221.5px,
- * three and a half pixels over, and with ordinary spaces it wraps and leaves
- * the bare word "CDT" alone on the second line, detached from the time it
- * qualifies. Bound, it breaks at the comma instead — "May 13, 2026," /
- * "7:00 AM CDT" — which still reads as a date and a time.
+ * With ordinary spaces, a line that runs over wraps and can leave the bare
+ * word "CDT" alone on the second line, detached from the time it qualifies.
+ * Bound, it breaks at the comma instead — "May 13, 2026," / "7:00 AM CDT" —
+ * which still reads as a date and a time.
  *
  * When the line fits, bound and unbound render identically, so this costs
- * nothing in the common case.
+ * nothing in the common case. Anyone re-measuring should use a browser with
+ * the real faces available and keep `font-weight: bold` in the probe.
  *
- * Two notes for anyone re-measuring. The figures above come from a browser
- * with the real faces available — not from the pinned Playwright container,
- * which has neither Suranna nor Georgia installed and substitutes a different
- * face again, so it cannot answer this question. And `.date` is bold while
- * Suranna ships only weight 400: a probe that omits `font-weight` measures a
- * synthesised face and comes out around 9px narrow, which is enough to draw
- * the opposite conclusion.
+ * (Earlier pixel figures here were measured in Suranna, the face the site
+ * loaded before Vollkorn, and no longer apply.)
  *
  * Written as an escape rather than a literal so it cannot be mistaken for an
  * ordinary space, here or in a diff.

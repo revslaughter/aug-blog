@@ -44,13 +44,12 @@
   border: 1px solid var(--color-accent-grape);
   border-right: 3px solid var(--color-accent-grape);
   border-bottom: 2px solid var(--color-accent-grape);
-  border-radius: 1.8rem;
+  border-radius: 1.75rem;
   padding: 1.25rem 1.5rem;
-  transition: box-shadow 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+  transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
 .card:hover {
-  box-shadow: 0.25 0.5rem 1.25rem rgba(70, 53, 42, 0.6);
   transform: translateY(-1px);
 }
 
@@ -149,7 +148,7 @@
   border: 2px solid var(--color-accent-grape);
   border-top: 0.5px solid var(--color-accent-grape);
   border-bottom: 4px solid var(--color-accent-grape);
-  border-radius: 1.8rem;
+  border-radius: 1.75rem;
   padding: 1.75rem 1.5rem 1.5rem;
 }
 
@@ -187,4 +186,15 @@
 
 .modalLink:hover {
   text-decoration: underline;
+}
+
+/* No lift or slide for visitors who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .card:hover {
+    transform: none;
+  }
+
+  .modal[open] .modalCard {
+    animation: none;
+  }
 }

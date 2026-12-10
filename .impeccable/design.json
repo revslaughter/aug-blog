@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T19:13:57.650Z",
+  "generatedAt": "2026-12-10T19:27:50.749Z",
   "title": "Design System: Antioch Urban Growers",
   "extensions": {
     "colorMeta": {
@@ -218,16 +218,6 @@
         "name": "feed-heading-fade",
         "value": "-5px 10px 5px 5px var(--color-surface)",
         "purpose": "Sticky Upcoming Events heading; hides cards scrolling under it. Functional."
-      },
-      {
-        "name": "schedule-panel-offset",
-        "value": "2px 2px 4px -1px var(--color-accent-green-soft)",
-        "purpose": "Schedule panel. Drift under the proposed One Pane Rule."
-      },
-      {
-        "name": "schedule-row-glow",
-        "value": "0px 0px 6px -3px var(--color-accent-gold)",
-        "purpose": "Schedule rows. Drift under the proposed One Pane Rule."
       }
     ],
     "motion": [
@@ -238,8 +228,8 @@
       },
       {
         "name": "card-lift",
-        "value": "box-shadow 0.15s ease, transform 0.15s ease, opacity 0.15s ease",
-        "purpose": "Event card hover: 1px rise."
+        "value": "transform 0.15s ease, opacity 0.15s ease",
+        "purpose": "Event card hover: 1px rise; none with prefers-reduced-motion."
       },
       {
         "name": "dialog-in",
@@ -251,6 +241,13 @@
       {
         "name": "split",
         "value": "800px"
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--color-accent-grape); outline-offset: 3px",
+        "purpose": "Every link and control, via :focus-visible."
       }
     ]
   },
@@ -293,15 +290,15 @@
       "refersTo": "event-card",
       "description": "Signature: sprout-wash card with a grape pressed edge; opens the event dialog.",
       "html": "<button class=\"ds-event\" type=\"button\"><span class=\"ds-event-date\">Sat, Apr 18 · 9:00 AM</span><span class=\"ds-event-title\">Produce Sale</span><span class=\"ds-event-loc\">2727 NE 44th St</span></button>",
-      "css": ".ds-event{display:block;width:100%;max-width:28rem;text-align:left;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;background:var(--color-surface-alt, #eef1de);color:var(--color-text, #46352a);border:1px solid var(--color-accent-grape, #6d3c82);border-right-width:3px;border-bottom-width:2px;border-radius:1.8rem;padding:1.25rem 1.5rem;cursor:pointer;transition:transform 0.15s ease;}.ds-event:hover{transform:translateY(-1px);}.ds-event:focus-visible{outline:2px solid var(--color-accent-grape, #6d3c82);outline-offset:3px;}.ds-event:active{transform:translateY(0);}.ds-event-date{display:block;font-size:0.9rem;font-weight:700;color:var(--color-accent-gold, #8f5115);}.ds-event-title{display:block;font-size:1.3rem;font-weight:700;line-height:1.15;margin-top:0.15rem;color:var(--color-accent-green, #4c6a30);}.ds-event-loc{display:block;font-size:0.95rem;color:var(--color-accent-green-soft, #57703a);}"
+      "css": ".ds-event{display:block;width:100%;max-width:28rem;text-align:left;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;background:var(--color-surface-alt, #eef1de);color:var(--color-text, #46352a);border:1px solid var(--color-accent-grape, #6d3c82);border-right-width:3px;border-bottom-width:2px;border-radius:1.75rem;padding:1.25rem 1.5rem;cursor:pointer;transition:transform 0.15s ease;}.ds-event:hover{transform:translateY(-1px);}.ds-event:focus-visible{outline:2px solid var(--color-accent-grape, #6d3c82);outline-offset:3px;}.ds-event:active{transform:translateY(0);}.ds-event-date{display:block;font-size:0.9rem;font-weight:700;color:var(--color-accent-gold, #8f5115);}.ds-event-title{display:block;font-size:1.3rem;font-weight:700;line-height:1.15;margin-top:0.15rem;color:var(--color-accent-green, #4c6a30);}.ds-event-loc{display:block;font-size:0.95rem;color:var(--color-accent-green-soft, #57703a);}"
     },
     {
       "name": "Schedule Panel",
       "kind": "custom",
       "refersTo": "schedule-panel",
-      "description": "The 'when' block on section pages: trellis panel with grape-edged sprout-wash rows. Shadows omitted per the proposed One Pane Rule.",
+      "description": "The 'when' block on section pages: one flat sprout-wash panel with the grape pressed edge, rows split by trellis rules, bold green labels.",
       "html": "<dl class=\"ds-schedule\"><div class=\"ds-row\"><dt>Days</dt><dd>Saturdays</dd></div><div class=\"ds-row\"><dt>Season</dt><dd>April – October</dd></div></dl>",
-      "css": ".ds-schedule{display:flex;flex-direction:column;gap:0.5rem;max-width:24rem;margin:0;padding:0.5rem;background:var(--color-border, #cdd8ab);border-radius:0.75rem;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;color:var(--color-text, #46352a);}.ds-row{background:var(--color-surface-alt, #eef1de);border-left:2px solid var(--color-accent-grape, #6d3c82);border-radius:0.4rem;padding:8px;}.ds-row dt{font-size:larger;text-decoration:underline;}.ds-row dd{margin:0;}"
+      "css": ".ds-schedule{max-width:24rem;margin:0;padding:0.25rem 1.25rem;background:var(--color-surface-alt, #eef1de);border:1px solid var(--color-accent-grape, #6d3c82);border-right-width:3px;border-bottom-width:2px;border-radius:0.75rem;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;color:var(--color-text, #46352a);}.ds-row{padding:0.6rem 0;}.ds-row + .ds-row{border-top:1px solid var(--color-border, #cdd8ab);}.ds-row dt{font-weight:700;color:var(--color-accent-green, #4c6a30);}.ds-row dd{margin:0.15rem 0 0;}"
     },
     {
       "name": "Plant Divider",
@@ -344,8 +341,8 @@
         "section": "elevation"
       },
       {
-        "name": "The Pressed Edge Rule (proposed)",
-        "body": "An inner block that needs to stand out uses the event card's pressed edge: a 1px grape border, thickened to 3px on the right and 2px on the bottom. It does not use a shadow.",
+        "name": "The Pressed Edge Rule",
+        "body": "An inner block that needs to stand out uses the event card's pressed edge: a 1px grape border, thickened to 3px on the right and 2px on the bottom. It does not use a shadow, and it never uses a bar on one side only.",
         "section": "elevation"
       }
     ],
@@ -362,11 +359,10 @@
       "**Don't** add a second display typeface. Vollkorn carries all reading text.",
       "**Don't** use stock photos of tractors, glossy blue-green gradients or \"solutions\" language (corporate agri-business).",
       "**Don't** use stark black and white, thin sans-serif type or a restaurant-menu minimalism (trendy farm-to-table).",
-      "**Don't** add a new shadow inside the page card until the depth rule is agreed; the schedule panel and row shadows are drift, not precedent.",
+      "**Don't** put a shadow or a one-sided bar on a block inside the page card; use the pressed edge.",
+      "**Don't** underline anything that is not a link.",
       "**Don't** add filled buttons; actions are large text links.",
-      "**Don't** hard-code hex values in component stylesheets.",
-      "**Don't** treat the leftover `create-next-app` styles in `styles/Home.module.css` (`.title`, `.card`, `.grid`, `.footer`, `.code`, `#0070f3`, `#eaeaea`) as part of the system. They are unused.",
-      "**Don't** rely on the Marcellus `@import` in `styles/globals.css`. No rule uses it."
+      "**Don't** hard-code hex values in component stylesheets."
     ]
   }
 }

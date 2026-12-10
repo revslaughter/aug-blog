@@ -1,4 +1,3 @@
-import { Fragment } from "react";
 import styles from "./schedule.module.css";
 
 /**
@@ -14,13 +13,9 @@ export default function NavSchedule({ schedule }) {
   if (schedule.length === 0) return null;
   return (
 		<dl className={styles.schedule}>
-			{/* No per-row wrapper element: the grid lives on the <dl>, so its
-          direct children are what flow into the `max-content 1fr` columns.
-          Wrapping each row in a <div> made those wrappers the grid items,
-          which laid N rows out as N columns. A keyed Fragment groups each
-          term/detail pair for React without adding a box, so the <dt> and
-          <dd> themselves are the grid children and land in the two columns,
-          row by row. */}
+			{/* Each term/detail pair is wrapped in a <div> (valid inside <dl>),
+          so the stylesheet can rule a line between rows. The <dl> stacks
+          the rows; it is not a grid. */}
 			{schedule.map(({ label, value }) => (
 				<div key={label}>
 					<dt>{label}</dt>

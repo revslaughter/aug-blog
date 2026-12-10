@@ -9,10 +9,9 @@
  * measure of its own, and the title shrink-wrapped to centre: four left edges
  * on one page, and a 90-plus-character line where nothing grouped.
  *
- * 600px, not an rem or ch measure, and deliberately so. The site sets
- * `html { font-size: 20px }`, so a rem here reads a quarter larger than it
- * looks; and Suranna's zero is wide enough that a ch-based measure lands well
- * past a comfortable line. An absolute width is the one that means what it says.
+ * 600px is an absolute width, kept from when the site set a 20px root size and
+ * loaded Suranna (both since removed). At today's 16px Vollkorn body it gives
+ * a comfortable line of roughly 75 characters.
  *
  * The column is left-aligned in the card rather than centred, so its left edge
  * stays where the page's content already began — the card's own padding.
@@ -45,6 +44,16 @@
  */
 .navPage :global(.article-content) {
   max-width: 800px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/*
+ * Dividers span the whole column from its left edge, like every other block.
+ * (On the home page they stay centred at their own 32rem width.)
+ */
+.navPage .divider {
+  max-width: none;
   margin-left: 0;
   margin-right: 0;
 }
