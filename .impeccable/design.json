@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T19:13:57.650Z",
+  "title": "Design System: Antioch Urban Growers",
+  "extensions": {
+    "colorMeta": {
+      "greenhouse-cream": {
+        "role": "neutral",
+        "displayName": "Greenhouse Cream",
+        "canonical": "oklch(94.3% 0.026 90.1)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#27241a",
+          "#443f33",
+          "#635d4e",
+          "#868070",
+          "#aaa496",
+          "#cfcabe",
+          "#f2eee4"
+        ]
+      },
+      "seed-paper": {
+        "role": "neutral",
+        "displayName": "Seed Paper",
+        "canonical": "oklch(97.3% 0.016 91.5)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#26241e",
+          "#424038",
+          "#615d54",
+          "#838076",
+          "#a7a49b",
+          "#cdcac2",
+          "#f1eee8"
+        ]
+      },
+      "sprout-wash": {
+        "role": "neutral",
+        "displayName": "Sprout Wash",
+        "canonical": "oklch(95.1% 0.025 114.2)",
+        "tonalRamp": [
+          "#0b0c06",
+          "#24251c",
+          "#3f4135",
+          "#5d5f50",
+          "#808272",
+          "#a4a698",
+          "#caccbf",
+          "#eef0e5"
+        ]
+      },
+      "bark": {
+        "role": "neutral",
+        "displayName": "Bark",
+        "canonical": "oklch(34.5% 0.031 54.4)",
+        "tonalRamp": [
+          "#110905",
+          "#2c211a",
+          "#4a3c34",
+          "#6b5a4f",
+          "#8f7c70",
+          "#b2a196",
+          "#d6c7be",
+          "#f8ece4"
+        ]
+      },
+      "vine-green": {
+        "role": "primary",
+        "displayName": "Vine Green",
+        "canonical": "oklch(48.6% 0.092 131.6)",
+        "tonalRamp": [
+          "#040f00",
+          "#182a06",
+          "#31481c",
+          "#4c6733",
+          "#6d8b54",
+          "#94af7e",
+          "#bcd4aa",
+          "#e2f6d3"
+        ]
+      },
+      "vine-green-soft": {
+        "role": "primary",
+        "displayName": "Vine Green Soft",
+        "canonical": "oklch(51.2% 0.084 129.3)",
+        "tonalRamp": [
+          "#050f00",
+          "#1b2908",
+          "#34471e",
+          "#506635",
+          "#718a56",
+          "#97ae80",
+          "#bfd2ab",
+          "#e5f5d4"
+        ]
+      },
+      "deep-vine": {
+        "role": "primary",
+        "displayName": "Deep Vine",
+        "canonical": "oklch(42.8% 0.080 131.4)",
+        "tonalRamp": [
+          "#050f00",
+          "#1a290b",
+          "#334721",
+          "#4e6639",
+          "#708a5a",
+          "#96ae83",
+          "#bed2ae",
+          "#e4f5d6"
+        ]
+      },
+      "date-amber": {
+        "role": "secondary",
+        "displayName": "Date Amber",
+        "canonical": "oklch(49.8% 0.108 58.8)",
+        "tonalRamp": [
+          "#1c0300",
+          "#3d1800",
+          "#603201",
+          "#864e19",
+          "#ad703d",
+          "#ce976c",
+          "#f0c09b",
+          "#ffe6c7"
+        ]
+      },
+      "grape": {
+        "role": "tertiary",
+        "displayName": "Grape",
+        "canonical": "oklch(44.7% 0.122 314.8)",
+        "tonalRamp": [
+          "#15011e",
+          "#32143f",
+          "#532d63",
+          "#754889",
+          "#9a6aaf",
+          "#bc92cf",
+          "#dfbbf0",
+          "#ffe1ff"
+        ]
+      },
+      "trellis-line": {
+        "role": "neutral",
+        "displayName": "Trellis Line",
+        "canonical": "oklch(86.2% 0.061 118.9)",
+        "tonalRamp": [
+          "#0a0d00",
+          "#22270e",
+          "#3d4325",
+          "#5a623d",
+          "#7c855e",
+          "#a1a987",
+          "#c7cfb1",
+          "#ecf2d9"
+        ]
+      },
+      "leaf-band": {
+        "role": "neutral",
+        "displayName": "Leaf Band",
+        "canonical": "oklch(83.1% 0.070 120.4)",
+        "tonalRamp": [
+          "#090d00",
+          "#21270a",
+          "#3c4421",
+          "#586339",
+          "#7b8659",
+          "#9faa83",
+          "#c6d0ad",
+          "#eaf3d6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Post and recipe titles (.article-title)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section page titles (h1)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Markdown h2 inside a page body."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Event card and event dialog titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Page prose; 38rem measure for posts and recipes, 600px for section pages."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "Home tagline, italic, vine green soft."
+      },
+      "call-to-action": {
+        "displayName": "Call to Action",
+        "purpose": "The one large link on a page (Visit our Store)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Event date line, date amber."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Inline code only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-ambient",
+        "value": "0 1.5rem 3rem rgba(70, 53, 42, 0.1)",
+        "purpose": "The page card. The one true lift on the site."
+      },
+      {
+        "name": "feed-heading-fade",
+        "value": "-5px 10px 5px 5px var(--color-surface)",
+        "purpose": "Sticky Upcoming Events heading; hides cards scrolling under it. Functional."
+      },
+      {
+        "name": "schedule-panel-offset",
+        "value": "2px 2px 4px -1px var(--color-accent-green-soft)",
+        "purpose": "Schedule panel. Drift under the proposed One Pane Rule."
+      },
+      {
+        "name": "schedule-row-glow",
+        "value": "0px 0px 6px -3px var(--color-accent-gold)",
+        "purpose": "Schedule rows. Drift under the proposed One Pane Rule."
+      }
+    ],
+    "motion": [
+      {
+        "name": "link-color",
+        "value": "color 0.15s ease",
+        "purpose": "Text link colour change on hover and focus."
+      },
+      {
+        "name": "card-lift",
+        "value": "box-shadow 0.15s ease, transform 0.15s ease, opacity 0.15s ease",
+        "purpose": "Event card hover: 1px rise."
+      },
+      {
+        "name": "dialog-in",
+        "value": "modalIn 0.15s ease-out (opacity 0 to 1, translateY 0.5rem to 0)",
+        "purpose": "Event dialog entrance."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "split",
+        "value": "800px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Page Card",
+      "kind": "card",
+      "refersTo": "page-card",
+      "description": "The sheet of seed paper that holds every page; one per page.",
+      "html": "<div class=\"ds-page-card\"><h1 class=\"ds-h\">Spring Plant Sale</h1><p class=\"ds-p\">Kick off the growing season with us.</p></div>",
+      "css": ".ds-page-card{background:var(--color-surface, #faf6ea);color:var(--color-text, #46352a);border:1px solid var(--color-border, #cdd8ab);border-radius:1.75rem;box-shadow:0 1.5rem 3rem rgba(70,53,42,0.1);padding:2.5rem 2rem;max-width:36rem;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;}.ds-page-card .ds-h{color:var(--color-accent-green, #4c6a30);font-size:2em;line-height:1.15;letter-spacing:0.01em;margin:0 0 0.5rem;}.ds-page-card .ds-p{margin:0;line-height:1.5;}"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Leaf-green band with wrapping, centred links; current page is deep vine and underlined.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\" aria-current=\"page\">Home</a><a class=\"ds-nav-link\" href=\"#\">Blog</a><a class=\"ds-nav-link\" href=\"#\">About</a><a class=\"ds-nav-link\" href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;justify-content:center;background:var(--color-nav-bg, #c1cf9c);width:100%;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;}.ds-nav-link{padding:0.5rem 0.75rem;color:var(--color-nav-text, #46352a);text-decoration:none;}.ds-nav-link:hover,.ds-nav-link:focus-visible{text-decoration:underline;}.ds-nav-link[aria-current=\"page\"]{color:var(--color-nav-active, #3f5827);text-decoration:underline;}.ds-nav-link:active{color:var(--color-nav-active, #3f5827);}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Date amber, underlined; grape on hover and focus.",
+      "html": "<p class=\"ds-p\">Visit us at <a class=\"ds-link\" href=\"#\">2727 NE 44th St, Kansas City, MO 64117</a>.</p>",
+      "css": ".ds-p{font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;color:var(--color-text, #46352a);line-height:1.5;}.ds-link{color:var(--color-accent-gold, #8f5115);text-decoration:underline;text-underline-offset:0.15em;transition:color 0.15s ease;}.ds-link:hover,.ds-link:focus-visible,.ds-link:active{color:var(--color-accent-grape, #6d3c82);}"
+    },
+    {
+      "name": "Store Link",
+      "kind": "custom",
+      "refersTo": "store-link",
+      "description": "The single large action on a page: a 1.5rem centred text link, never a button.",
+      "html": "<div class=\"ds-store\"><a class=\"ds-store-link\" href=\"#\">Visit our Store</a></div>",
+      "css": ".ds-store{text-align:center;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;}.ds-store-link{font-size:1.5rem;color:var(--color-accent-gold, #8f5115);text-decoration:underline;text-underline-offset:0.15em;transition:color 0.15s ease;}.ds-store-link:hover,.ds-store-link:focus-visible,.ds-store-link:active{color:var(--color-accent-grape, #6d3c82);}"
+    },
+    {
+      "name": "Event Card",
+      "kind": "card",
+      "refersTo": "event-card",
+      "description": "Signature: sprout-wash card with a grape pressed edge; opens the event dialog.",
+      "html": "<button class=\"ds-event\" type=\"button\"><span class=\"ds-event-date\">Sat, Apr 18 · 9:00 AM</span><span class=\"ds-event-title\">Produce Sale</span><span class=\"ds-event-loc\">2727 NE 44th St</span></button>",
+      "css": ".ds-event{display:block;width:100%;max-width:28rem;text-align:left;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;background:var(--color-surface-alt, #eef1de);color:var(--color-text, #46352a);border:1px solid var(--color-accent-grape, #6d3c82);border-right-width:3px;border-bottom-width:2px;border-radius:1.8rem;padding:1.25rem 1.5rem;cursor:pointer;transition:transform 0.15s ease;}.ds-event:hover{transform:translateY(-1px);}.ds-event:focus-visible{outline:2px solid var(--color-accent-grape, #6d3c82);outline-offset:3px;}.ds-event:active{transform:translateY(0);}.ds-event-date{display:block;font-size:0.9rem;font-weight:700;color:var(--color-accent-gold, #8f5115);}.ds-event-title{display:block;font-size:1.3rem;font-weight:700;line-height:1.15;margin-top:0.15rem;color:var(--color-accent-green, #4c6a30);}.ds-event-loc{display:block;font-size:0.95rem;color:var(--color-accent-green-soft, #57703a);}"
+    },
+    {
+      "name": "Schedule Panel",
+      "kind": "custom",
+      "refersTo": "schedule-panel",
+      "description": "The 'when' block on section pages: trellis panel with grape-edged sprout-wash rows. Shadows omitted per the proposed One Pane Rule.",
+      "html": "<dl class=\"ds-schedule\"><div class=\"ds-row\"><dt>Days</dt><dd>Saturdays</dd></div><div class=\"ds-row\"><dt>Season</dt><dd>April – October</dd></div></dl>",
+      "css": ".ds-schedule{display:flex;flex-direction:column;gap:0.5rem;max-width:24rem;margin:0;padding:0.5rem;background:var(--color-border, #cdd8ab);border-radius:0.75rem;font-family:var(--font-body, Vollkorn), Georgia, Times, 'Times New Roman', serif;color:var(--color-text, #46352a);}.ds-row{background:var(--color-surface-alt, #eef1de);border-left:2px solid var(--color-accent-grape, #6d3c82);border-radius:0.4rem;padding:8px;}.ds-row dt{font-size:larger;text-decoration:underline;}.ds-row dd{margin:0;}"
+    },
+    {
+      "name": "Plant Divider",
+      "kind": "custom",
+      "refersTo": "plant-divider",
+      "description": "Signature: a vine with small plant leaves alternately raised and flipped; replaces <hr>.",
+      "html": "<div class=\"ds-divider\" aria-hidden=\"true\"><svg viewBox=\"0 0 320 30\" width=\"100%\" height=\"30\"><path d=\"M0 15 Q20 5 40 15 T80 15 T120 15 T160 15 T200 15 T240 15 T280 15 T320 15\" fill=\"none\" stroke=\"#94af7e\" stroke-width=\"1.5\"/><path d=\"M40 7 q4 -6 8 0 q-4 4 -8 0z\" fill=\"#4c6a30\"/><path d=\"M120 23 q4 6 8 0 q-4 -4 -8 0z\" fill=\"#6d3c82\"/><path d=\"M200 7 q4 -6 8 0 q-4 4 -8 0z\" fill=\"#57703a\"/><path d=\"M280 23 q4 6 8 0 q-4 -4 -8 0z\" fill=\"#8f5115\"/></svg></div>",
+      "css": ".ds-divider{max-width:32rem;margin:auto;padding:0.5rem 0;opacity:0.9;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sunlit Greenhouse",
+    "overview": "The site is a warm room full of light and growing things. A single sheet of seed paper (the page card) lies on a sun-warmed cream table. Everything the farm wants to say is written on that sheet in one bookish serif. Vine green carries the headings, date amber marks every link, and grape is the small, rich accent that frames the event cards. Hand-drawn vines and small plant icons separate one thought from the next, in place of hard rules.\n\nThe greenhouse is a working place, not a showroom. It must feel like a neighbour's place that you can walk into: warm, a bit playful, made by hand, and clear about when and where to come. The client writes all the words in the CMS, so the system must hold any length of content without breaking its calm.\n\nThe site must never look like **corporate agri-business** (stock photos of tractors, glossy blue-green gradients, \"solutions\" language) or **trendy farm-to-table** (stark black and white, thin sans-serif, an expensive-restaurant look).",
+    "keyCharacteristics": [
+      "One serif family (Vollkorn) for everything a visitor reads.",
+      "Warm cream ground, one seed-paper card, tonal fills inside it.",
+      "Green for structure, amber for action, grape for accent.",
+      "Vine and plant-icon dividers in place of lines and rules.",
+      "Centred, single-column composition on the home page; one left-aligned reading column on section pages."
+    ],
+    "rules": [
+      {
+        "name": "The One Job Rule",
+        "body": "Each accent does one job: green is structure, amber is action, grape is accent. A link is never green in body copy, and a heading is never amber.",
+        "section": "colors"
+      },
+      {
+        "name": "The Token-Only Rule",
+        "body": "Every colour comes from a `--color-*` custom property in `styles/globals.css`. A hex value in a component stylesheet is drift.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Vollkorn carries every word a visitor reads. Do not add a second display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Pane Rule (proposed)",
+        "body": "The page card is the only element that casts an ambient shadow. Everything inside the card is flat and gets its depth from tone (sprout wash on seed paper) and from its border.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pressed Edge Rule (proposed)",
+        "body": "An inner block that needs to stand out uses the event card's pressed edge: a 1px grape border, thickened to 3px on the right and 2px on the bottom. It does not use a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every colour from the `--color-*` custom properties in `styles/globals.css`.",
+      "**Do** set every heading in vine green (#4c6a30) and every body link in date amber (#8f5115) with a grape (#6d3c82) hover.",
+      "**Do** keep one page card per page, with the card ambient shadow (`0 1.5rem 3rem rgba(70, 53, 42, 0.1)`).",
+      "**Do** separate sections with the vine or plant divider, not with `<hr>` or grey rules.",
+      "**Do** keep section page content in one 600px left-aligned column with one shared left edge.",
+      "**Do** design every block for empty, short and long client-written content.",
+      "**Do** keep `--color-bg` and the `theme-color` meta tag in `pages/_app.js` the same value."
+    ],
+    "donts": [
+      "**Don't** add a second display typeface. Vollkorn carries all reading text.",
+      "**Don't** use stock photos of tractors, glossy blue-green gradients or \"solutions\" language (corporate agri-business).",
+      "**Don't** use stark black and white, thin sans-serif type or a restaurant-menu minimalism (trendy farm-to-table).",
+      "**Don't** add a new shadow inside the page card until the depth rule is agreed; the schedule panel and row shadows are drift, not precedent.",
+      "**Don't** add filled buttons; actions are large text links.",
+      "**Don't** hard-code hex values in component stylesheets.",
+      "**Don't** treat the leftover `create-next-app` styles in `styles/Home.module.css` (`.title`, `.card`, `.grid`, `.footer`, `.code`, `#0070f3`, `#eaeaea`) as part of the system. They are unused.",
+      "**Don't** rely on the Marcellus `@import` in `styles/globals.css`. No rule uses it."
+    ]
+  }
+}
